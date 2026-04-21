@@ -1,0 +1,17 @@
+{
+  "framework": "nextjs",
+  "functions": {
+    "app/api/cron/spotify-sync-artists/route.ts": { "maxDuration": 300 },
+    "app/api/cron/spotify-feature-albums/route.ts": { "maxDuration": 300 }
+  },
+  "crons": [
+    {
+      "path": "/api/cron/spotify-sync-artists",
+      "schedule": "0 2 * * 0"
+    },
+    {
+      "path": "/api/cron/spotify-feature-albums",
+      "schedule": "0 3 * * *"
+    }
+  ]
+}
